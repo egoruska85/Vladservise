@@ -69,3 +69,5 @@ group :test do
 end
 
 gem 'rails_admin', '~> 3.3'
+gem 'devise'
+gem "cssbundling-rails"
